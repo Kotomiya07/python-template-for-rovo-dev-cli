@@ -142,7 +142,7 @@ get_project_name() {
         PROJECT_NAME=$DEFAULT_PROJECT_NAME
     fi
 
-    # Validate project name (Python package naming rules)
+    # Validate project name ( package naming rules)
     if ! echo "$PROJECT_NAME" | grep -qE '^[a-z][a-z0-9_]*$'; then
         print_error "Invalid project name. Use lowercase letters, numbers, and underscores only."
         print_error "Must start with a letter."
@@ -156,9 +156,9 @@ get_project_name() {
 update_project_name() {
     print_step "Updating project name to '$PROJECT_NAME'..."
 
-    # Use the Python script if it exists
+    # Use the  script if it exists
     if [ -f "scripts/update_project_name.py" ]; then
-        python scripts/update_project_name.py "$PROJECT_NAME"
+        python3 scripts/update_project_name.py "$PROJECT_NAME"
     else
         # Fallback to manual replacement
         # Update in specific files
