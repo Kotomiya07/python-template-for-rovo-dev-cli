@@ -105,13 +105,31 @@ check_github_cli() {
     fi
 }
 
-check_claude_code() {
-    print_step "Installing Claude Code..."
-    npm i -g @anthropic-ai/claude-code
-    print_success "Claude Code installed"
-    print_step "Checking Claude Code..."
-    claude --version
-    print_success "Claude Code checked"
+check_rovodev_cli() {
+    print_step "Checking Rovo Dev CLI..."
+    if ! acli -v &> /dev/null; then
+        print_error "Rovo Dev CLI is not installed."
+        print_step "Installing Rovo Dev CLI..."
+        if [[ "$OSTYPE" == "darwin"* ]]; then
+            brew tap atlassian/homebrew-acli
+            brew install acli
+        elif [[ "$OSTYPE" == "linux"* ]]; then
+            sudo apt-get install -y wget gnupg2
+            sudo mkdir -p -m 755 /etc/apt/keyrings
+            wget -nv -O- https://acli.atlassian.com/gpg/public-key.asc | sudo gpg --dearmor -o /etc/apt/keyrings/acli-archive-keyring.gpg
+            sudo chmod go+r /etc/apt/keyrings/acli-archive-keyring.gpg
+            echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/acli-archive-keyring.gpg] https://acli.atlassian.com/linux/deb stable main" | sudo tee /etc/apt/sources.list.d/acli.list > /dev/null
+            sudo apt update
+            sudo apt install -y acli
+        else
+            print_error "Unsupported OS. Please install Rovo Dev CLI manually."
+            exit 1
+        fi
+        print_success "Rovo Dev CLI installed"
+    fi
+    print_step "Checking Rovo Dev CLI..."
+    acli --version
+    print_success "Rovo Dev CLI checked"
 }
 
 # Get project name from user
@@ -201,7 +219,7 @@ init_git() {
         print_step "Initializing git repository..."
         git init
         git add .
-        git commit -m "Initial commit from python-claude-template"
+        git commit -m "Initial commit from python-rovodev-template"
         print_success "Git repository initialized"
     else
         print_success "Git repository already exists"
@@ -221,14 +239,14 @@ run_tests() {
 
 # Main setup flow
 main() {
-    echo "🚀 Python Claude Template Setup"
+    echo "🚀 Python Rovo Dev CLI Template Setup"
     echo "==============================="
     echo
 
     # Check prerequisites
     check_uv
     check_npm
-    check_claude_code
+    check_rovodev_cli
     check_github_cli
 
     # Get project configuration
@@ -263,7 +281,7 @@ main() {
     echo "  make pr                # Create pull request"
     echo "  make issue-bug         # Create bug report"
     echo "  make issue-feature     # Create feature request"
-    echo "  make issue-claude      # Create Claude Code collaboration issue"
+    echo "  make issue-rovodev-cli      # Create Rovo Dev CLI collaboration issue"
     echo "  make issue             # Create issue (template selection)"
     echo
 }

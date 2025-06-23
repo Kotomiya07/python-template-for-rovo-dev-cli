@@ -25,7 +25,7 @@ def get_files_to_update() -> list[Path]:
     """Get list of files that need project name updates."""
     files = [
         "pyproject.toml",
-        "CLAUDE.md",
+        ".agent.md",
         "README.md",
         "tests/conftest.py",
         "tests/unit/test_example.py",
@@ -174,7 +174,7 @@ def main() -> None:
         print("\nDon't forget to:")
         print("  1. Update author information in pyproject.toml")
         print("  2. Update the project description in README.md")
-        print("  3. Review and update CLAUDE.md if needed")
+        print("  3. Review and update .agent.md if needed")
 
 
 if __name__ == "__main__":

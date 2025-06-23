@@ -1,13 +1,13 @@
-# Python Template for Claude Code
+# Python Template for Rovo Dev CLI
 
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![uv](https://img.shields.io/badge/uv-latest-green.svg)](https://github.com/astral-sh/uv)
 [![Ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Checked with mypy](https://www.mypy-lang.org/static/mypy_badge.svg)](https://mypy-lang.org/)
-[![CI](https://github.com/discus0434/python-template-for-claude-code/actions/workflows/ci.yml/badge.svg)](https://github.com/discus0434/python-template-for-claude-code/actions/workflows/ci.yml)
-[![Benchmark](https://github.com/discus0434/python-template-for-claude-code/actions/workflows/benchmark.yml/badge.svg)](https://github.com/discus0434/python-template-for-claude-code/actions/workflows/benchmark.yml)
+[![CI](https://github.com/Kotomiya07/python-template-for-rovo-dev-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/Kotomiya07/python-template-for-rovo-dev-cli/actions/workflows/ci.yml)
+[![Benchmark](https://github.com/Kotomiya07/python-template-for-rovo-dev-cli/actions/workflows/benchmark.yml/badge.svg)](https://github.com/Kotomiya07/python-template-for-rovo-dev-cli/actions/workflows/benchmark.yml)
 
-[Claude Code](https://www.anthropic.com/claude-code)との協働に最適化された、プロダクション対応のPythonプロジェクトテンプレートです。厳格な型チェック、自動パフォーマンス測定、包括的なドキュメント、進化するメモリ管理システムを備えています。
+[Rovo Dev CLI](https://community.atlassian.com/forums/Rovo-Dev-AI-Agents-Beta-articles/Introducing-Rovo-Dev-CLI-AI-Powered-Development-in-your-terminal/ba-p/3043623)との協働に最適化された、プロダクション対応のPythonプロジェクトテンプレートです。厳格な型チェック、自動パフォーマンス測定、包括的なドキュメント、進化するメモリ管理システムを備えています。
 
 ## 🚀 クイックスタート
 
@@ -29,7 +29,7 @@ make setup
 セットアップスクリプトは以下を実行します：
 - すべての `project_name` を実際のプロジェクト名に更新（途中でプロジェクト名を入力するように求められます）
 - uvを使用してPython環境を初期化
-- Claude Codeをインストール
+- Rovo Dev CLIをインストール
 - GitHub CLI（`gh`）をインストール（途中でログインを求められます）
 - すべての依存関係をインストール
 - pre-commitフックを設定
@@ -62,8 +62,8 @@ uv run pytest
 
 ## ✨ 主な特徴
 
-### 🚀 Claude Code最適化
-- **進化するメモリシステム** - CLAUDE.mdが動的に更新される知識ベース
+### 🚀 Rovo Dev CLI最適化
+- **進化するメモリシステム** - .agent.mdが動的に更新される知識ベース
 - **体系的な更新プロトコル** - 頻度・変更・品質指標ベースの自動更新
 - **分散ドキュメント管理** - プロジェクトタイプ別の専門ガイド
 - **GitHub統合** - `make pr`、`make issue`コマンドでシームレスな操作
@@ -102,9 +102,9 @@ uv run pytest
 - ✅ キャッシュ最適化された実行環境
 
 ### 📚 包括的ドキュメント
-- ✅ **動的CLAUDE.md** - プロジェクトと共に進化する知識ベース
+- ✅ **動的.agent.md** - プロジェクトと共に進化する知識ベース
 - ✅ **専門ガイド** - ML/バックエンドプロジェクト対応
-- ✅ **協働戦略ガイド** - 人間とClaude Codeの効果的な連携方法
+- ✅ **協働戦略ガイド** - 人間とRovo Dev CLIの効果的な連携方法
 - ✅ **メモリ更新プロトコル** - ドキュメント品質管理フレームワーク
 
 ## 📁 プロジェクト構造
@@ -141,7 +141,7 @@ project-root/
 ├── pyproject.toml               # 依存関係・ツール設定
 ├── .pre-commit-config.yaml      # pre-commit設定
 ├── README.md                    # プロジェクト説明
-└── CLAUDE.md                    # Claude Code用ガイド
+└── .agent.md                    # Rovo Dev CLI用ガイド
 ```
 
 ## 🛠️ 開発
@@ -271,23 +271,23 @@ uv sync --all-extras
 uv lock --upgrade
 ```
 
-## 🤖 Claude Code との次世代協働システム
+## 🤖 Rovo Dev CLI との次世代協働システム
 
-このテンプレートはClaude Codeとの協働を革新的にサポートします：
+このテンプレートはRovo Dev CLIとの協働を革新的にサポートします：
 
 ### 🧠 進化するメモリシステム
 - **体系的更新プロトコル**: 頻度・変更等による自動更新判定
-- **分散メモリ管理**: メイン（CLAUDE.md）とサブ（専門ガイド）の最適分散
+- **分散メモリ管理**: メイン（.agent.md）とサブ（専門ガイド）の最適分散
 
 ### 🔄 自己改善サイクル
-Claude Code使用時の自動学習・改善プロセス：
+Rovo Dev CLI使用時の自動学習・改善プロセス：
 
 1. **パターン検出**: 同じ質問2回で自動FAQ追加
 2. **品質監視**: 再質問率25%超過で改善トリガー
 3. **情報統合**: 新しい知識の体系的な蓄積
 4. **効果測定**: 協働効率の継続的向上
 
-### 🎯 Claude Code最適化機能
+### 🎯 Rovo Dev CLI最適化機能
 
 **即座に利用可能**:
 - プロジェクトコンテキストの自動把握
@@ -310,13 +310,13 @@ Claude Code使用時の自動学習・改善プロセス：
 ## 📚 ドキュメント階層
 
 ### 🎯 メインドキュメント
-- **[CLAUDE.md](CLAUDE.md)** - 動的進化する包括的プロジェクトガイド
+- **[.agent.md](.agent.md)** - 動的進化する包括的プロジェクトガイド
   - プロジェクト概要・コーディング規約
   - よく使うコマンド・GitHub操作
   - 型ヒント・テスト戦略・セキュリティ
 
 ### 🤝 協働・戦略ガイド
-- **[claude-collaboration-guide.md](docs/claude-collaboration-guide.md)** - Claude Code協働の全て
+- **[rovodev-collaboration-guide.md](docs/rovodev-collaboration-guide.md)** - Rovo Dev CLI協働の全て
   - メモリ更新プロトコル・品質管理フレームワーク
   - 段階的カスタマイズ・動的ルール追加
   - 効果的なフィードバックループ・継続的改善
@@ -339,7 +339,7 @@ Claude Code使用時の自動学習・改善プロセス：
 - [ ] **作者情報更新**: `pyproject.toml`の`authors`セクション
 - [ ] **ライセンス選択**: LICENSEファイルを適切なライセンスに更新
 - [ ] **README.md更新**: プロジェクト固有の説明・機能・使用方法
-- [ ] **CLAUDE.md カスタマイズ**: プロジェクト概要をテンプレートから更新
+- [ ] **.agent.md カスタマイズ**: プロジェクト概要をテンプレートから更新
 
 ### ⚙️ 開発環境・品質設定
 - [ ] **依存関係調整**: プロジェクトに必要な追加パッケージの導入
@@ -357,7 +357,7 @@ Claude Code使用時の自動学習・改善プロセス：
 - [ ] **Secrets管理**: 必要なAPI키や認証情報の安全な設定
 
 ### 📚 ドキュメント・協働設定
-- [ ] **CLAUDE.md詳細化**: プロジェクト固有の開発ルール・制約の追加
+- [ ] **.agent.md詳細化**: プロジェクト固有の開発ルール・制約の追加
 - [ ] **専門ガイド選択**: ML/バックエンドなど該当するガイドのインポート
 - [ ] **チーム規約**: `docs/team-rules.md`などチーム固有ルールの追加
 - [ ] **協働メトリクス**: 効率指標の初期値設定・測定開始
@@ -410,9 +410,11 @@ addopts = [
 - **[pytest ドキュメント](https://docs.pytest.org/en/stable/)** - テストフレームワーク
 - **[Hypothesis ドキュメント](https://hypothesis.readthedocs.io/)** - プロパティベーステスト
 
-### 🤖 Claude Code関連
-- **[Claude Code 公式サイト](https://www.anthropic.com/claude-code)** - 基本情報・インストール
-- **[Claude Code ドキュメント](https://docs.anthropic.com/en/docs/claude-code)** - 使用方法・ベストプラクティス
+<!--
+### 🤖 Rovo Dev CLI関連
+- **[Rovo Dev CLI 公式サイト]()** - 基本情報・インストール
+- **[Rovo Dev CLI ドキュメント]()** - 使用方法・ベストプラクティス
+-->
 
 ### 🐍 Python・型ヒント
 - **[PEP 695 - Type Parameter Syntax](https://peps.python.org/pep-0695/)** - 新型構文仕様
@@ -431,10 +433,10 @@ addopts = [
 
 ## 🚀 始めましょう
 
-Claude Codeとの協働による、次世代Python開発を体験してください：
+Rovo Dev CLIとの協働による、次世代Python開発を体験してください：
 
 1. **このテンプレートを使用** → 「Use this template」ボタンをクリック
 2. **セットアップ実行** → `make setup`で全自動環境構築
 3. **開発開始** → 型安全・高性能・自動品質管理の開発環境を即座に利用
 
-**Happy Coding with Claude! 🤖✨**
+**Happy Coding with Rovo Dev CLI! 🤖✨**

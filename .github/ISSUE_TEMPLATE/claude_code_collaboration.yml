@@ -1,14 +1,14 @@
-name: 🤖 Claude Code協働の改善
-description: Claude Codeとの協働体験の改善提案
-title: "[Claude Code]: "
-labels: ["claude-code", "enhancement", "triage"]
+name: 🤖 Rovo Dev CLI協働の改善
+description: Rovo Dev CLIとの協働体験の改善提案
+title: "[Rovo Dev CLI]: "
+labels: ["rovodev-cli", "enhancement", "triage"]
 
 body:
   - type: markdown
     attributes:
       value: |
-        Claude Codeとの協働体験の改善にご協力いただきありがとうございます！
-        CLAUDE.mdや開発プロセスの改善提案をお聞かせください。
+        Rovo Dev CLIとの協働体験の改善にご協力いただきありがとうございます！
+        .agent.mdや開発プロセスの改善提案をお聞かせください。
 
   - type: dropdown
     id: category
@@ -16,7 +16,7 @@ body:
       label: 改善カテゴリ
       description: どの分野の改善提案ですか？
       options:
-        - CLAUDE.mdの内容改善
+        - .agent.mdの内容改善
         - 開発プロセスの改善
         - ドキュメント構造の改善
         - 自動化の追加
@@ -28,10 +28,10 @@ body:
     id: current-problem
     attributes:
       label: 現在の問題
-      description: Claude Codeとの協働で困っていることや改善したいことを説明してください
+      description: Rovo Dev CLIとの協働で困っていることや改善したいことを説明してください
       placeholder: |
-        - 特定の作業でClaude Codeが迷うことが多い
-        - CLAUDE.mdに足りない情報がある
+        - 特定の作業でRovo Dev CLIが迷うことが多い
+        - .agent.mdに足りない情報がある
         - 繰り返し同じ説明をする必要がある
         など
     validations:
@@ -43,7 +43,7 @@ body:
       label: 提案する改善策
       description: どのような改善を提案しますか？
       placeholder: |
-        - CLAUDE.mdに〜の情報を追加する
+        - .agent.mdに〜の情報を追加する
         - 〜の作業をスクリプト化する
         - 〜のドキュメントを作成する
         など
@@ -51,10 +51,10 @@ body:
       required: true
 
   - type: textarea
-    id: claude-md-addition
+    id: rovodev-cli-md-addition
     attributes:
-      label: CLAUDE.mdへの追加内容（該当する場合）
-      description: CLAUDE.mdに追加したい内容があれば記載してください
+      label: .agent.mdへの追加内容（該当する場合）
+      description: .agent.mdに追加したい内容があれば記載してください
       render: markdown
       placeholder: |
         ```markdown
@@ -74,7 +74,7 @@ body:
       label: 期待される効果
       description: この改善により、どのような効果を期待しますか？
       placeholder: |
-        - Claude Codeとのやり取りが〜％効率化される
+        - Rovo Dev CLIとのやり取りが〜％効率化される
         - 新メンバーのオンボーディング時間が短縮される
         - 繰り返し作業が自動化される
         など
